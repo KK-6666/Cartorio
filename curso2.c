@@ -127,6 +127,7 @@ int main()
 	printf("\t 1- Registrar Usuario\n");
 	printf("\t 2- Consultar Usuario\n");
 	printf("\t 3- Deletar Usuario\n\n");
+	printf("\t4 - Sair do Sistema\n");
 	printf("Opção:");
 	
 	scanf("%d", &opcao); //armazena escolha do usuario
@@ -149,6 +150,11 @@ int main()
 		case 3:
 		deletar();
 		system("pause");
+		break;
+		
+		case 4:
+		printf("Obrigador por usar o sistema");
+		return 0;
 		break;
 		
 		default:
