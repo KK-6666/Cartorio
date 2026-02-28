@@ -124,10 +124,10 @@ int main()
 	printf("Tela inicial!\n\n");// menu
 	printf("Olá mundo, Olá curso! \n");
 	printf("Escolha uma dessas escolhas:\n\n"); 
-	printf("\t 1- Registrar Usuario\n");
-	printf("\t 2- Consultar Usuario\n");
-	printf("\t 3- Deletar Usuario\n\n");
-	printf("\t4 - Sair do Sistema\n");
+	printf("\t1- Registrar Usuario\n");
+	printf("\t2- Consultar Usuario\n");
+	printf("\t3- Deletar Usuario\n");
+	printf("\t4 - Sair do Sistema\n\n");
 	printf("Opção:");
 	
 	scanf("%d", &opcao); //armazena escolha do usuario
